@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-brand-dark text-white font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .hero-bg {
+    background: radial-gradient(ellipse at center, rgba(59, 130, 246, 0.3) 0%, rgba(10, 15, 28, 0.8) 50%, rgba(10, 15, 28, 1) 100%);
+  }
+  
+  .feature-card {
+    @apply bg-gradient-to-br from-blue-500/10 to-purple-500/10 border border-blue-500/20 rounded-xl p-6 backdrop-blur-sm;
+  }
+  
+  .roadmap-item {
+    @apply relative bg-brand-navy/50 border border-blue-500/30 rounded-lg p-6 backdrop-blur-sm;
+  }
+  
+  .roadmap-connector {
+    @apply absolute top-1/2 -right-4 w-8 h-0.5 bg-blue-500 transform -translate-y-1/2;
+  }
+  
+  .roadmap-dot {
+    @apply absolute -top-2 -left-2 w-4 h-4 bg-blue-500 rounded-full border-2 border-brand-dark;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent;
+  }
+  
+  .btn-primary {
+    @apply bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition-colors duration-200;
+  }
+  
+  .btn-outline {
+    @apply border border-blue-500 text-blue-400 hover:bg-blue-500 hover:text-white px-6 py-3 rounded-lg font-medium transition-all duration-200;
+  }
+}
